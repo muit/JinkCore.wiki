@@ -1,0 +1,1 @@
+The **Entity Oriented Model** is a design pattern that implements "entities" as the base for any alive creature or human in a game.
