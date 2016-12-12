@@ -2,5 +2,5 @@ The **Entity Oriented Model** is a design pattern that implements "entities" as 
 
 ## Classes
 * [Entity](https://github.com/muit/JinkCore/wiki/Entity)
-* Faction
+* [Faction](https://github.com/muit/JinkCore/wiki/Faction)
 * Spell
