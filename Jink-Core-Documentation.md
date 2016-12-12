@@ -2,7 +2,7 @@
 
 ## Features
 
-* Entity Oriented Model
+* [Entity Oriented Model](https://github.com/muit/JinkCore/wiki/Entity-Oriented-Model)
 * AI
 * (Data Driven) Missions
 * Items
